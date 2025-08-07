@@ -1,0 +1,16 @@
+# 学生信息管理HTTP API服务依赖包
+
+# MySQL数据库连接器
+mysql-connector-python==9.3.0
+
+# HTTP请求库（用于测试API）
+requests==2.32.3
+
+# 可选：如果需要更好的JSON处理
+# ujson>=4.0.0
+
+# 可选：如果需要更好的日志处理
+# colorlog>=6.0.0
+
+# 可选：如果需要配置文件支持
+# python-dotenv>=0.19.0 
