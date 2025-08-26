@@ -1,6 +1,8 @@
 import mysql.connector
 import os
+import sys
 from datetime import datetime
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from utility.DB_connection import DatabaseManager
 
 def main():

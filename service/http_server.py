@@ -4,6 +4,9 @@ import mysql.connector
 from http.server import HTTPServer, BaseHTTPRequestHandler
 import logging
 from datetime import datetime
+import sys
+import os
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from utility.http_connection import StudentAPI
 
 # 配置日志
